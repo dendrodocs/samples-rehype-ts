@@ -1,0 +1,23 @@
+{
+  "name": "dendrodocs-samples-rehype-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TypeScript sample DendroDocs renderer that turns intermediary JSON into HTML through HAST and Rehype.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "generate": "npm run build && node build/generate.js",
+    "check": "npm run build && node build/generate.js --check"
+  },
+  "dependencies": {
+    "hastscript": "^9.0.1",
+    "rehype-format": "^5.0.1",
+    "rehype-stringify": "^10.0.1",
+    "unified": "^11.0.5"
+  },
+  "devDependencies": {
+    "@types/hast": "^3.0.5",
+    "@types/node": "^26.6.3",
+    "typescript": "^7.0.2"
+  }
+}
